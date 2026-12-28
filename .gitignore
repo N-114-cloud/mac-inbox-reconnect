@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.lnk
+*.log
+*.zip
+*.json
+.env*
+status.txt
+stop
+retry
