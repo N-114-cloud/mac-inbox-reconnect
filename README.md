@@ -1,4 +1,4 @@
-# Mac Inbox Reconnect
+# Windows 自动重连 Mac 共享文件夹 · SMB 局域网文件共享
 
 **Windows 笔记本连回家里或工作室的 Wi-Fi 后，自动恢复 Mac 共享收件箱。**
 
@@ -9,6 +9,15 @@
 > **免费使用，有使用限制。禁止 Claude 及其用户使用。** 即使在本项目中没有调用 Claude，Claude 用户也不在许可范围内。请先阅读 [LICENSE](LICENSE)。本项目公开源代码，采用自定义许可。
 >
 > **Free of charge for eligible users. Claude and Claude users are excluded.** See [LICENSE](LICENSE).
+
+## 适用系统与测试机型
+
+| 项目 | 说明 |
+| --- | --- |
+| Mac 端 | 在 macOS 开启系统 SMB 文件共享并允许读写，无需安装客户端。尚未验证最低 macOS 版本 |
+| 测试机型 | Mac mini（Apple M6，Mac18,5），macOS 27.3。早期 SMB 互访使用联想 ThinkBook 16p 2022（Windows 11） |
+| Windows 端 | 自动重连程序在 Windows 11 上运行，需要 Windows PowerShell 5.1 和 Python 3.10 或更高版本（含 `pythonw.exe`） |
+| 实测范围 | 公开版 1.0.0 在 Mac 上通过 26 项离线测试，另已核对 SMB 协商。实际 Wi-Fi 重连和双向回传使用定制版，公开版仍待全新 Windows 安装验证 |
 
 ## 适合怎样的使用场景
 
